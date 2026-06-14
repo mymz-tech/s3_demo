@@ -41,7 +41,8 @@ The main goals of this project are:
 
 ## Application Workflow
 
-📄 Local CSV File ➜ 🐍 main.py ➜ 🪣 Create Bucket ➜ 📤 Upload File ➜ 🗑 Delete File ➜ ☁️ Amazon S3
+<img width="1631" height="311" alt="image" src="https://github.com/user-attachments/assets/b772ddab-fcd2-47b4-8360-f6fbaa81105a" />
+
 
 ---
 
@@ -177,7 +178,8 @@ The main goals of this project are:
 The final solution is a Python-based automation code is capable of:
 
 * Creating S3 buckets
-* Uploading files to Amazon S3
+* Reading Raw files From Amazon S3
+* Uploading Transformed files to Amazon S3
 * Deleting files from Amazon S3
 * Handling AWS errors gracefully
 * Executing all operations through a single entry point
@@ -221,7 +223,7 @@ If I were to continue developing this project, I would add:
 | **Folder Deletion** | Add functionality to delete all objects under a given S3 prefix. |
 | **Automated Testing** | Add unit tests using pytest to improve reliability. |
 | **CI/CD** | Automate deployment using GitHub Actions or AWS CodePipeline. |
-
+| **DataBricks** | Connection with data bricks to do analysis on the transformed data and connect with the either power BI or AI tool. |
 
 ---
 
