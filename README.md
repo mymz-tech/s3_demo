@@ -24,7 +24,7 @@ The main goals of this project are:
 
 ## Tech Stack
 
-| Tool       | Why                                                                 |
+| Tool       | Why                                                                  |
 |------------|----------------------------------------------------------------------|
 | Python     | Simple, widely used in Data Engineering, strong cloud integration.   |
 | Boto3      | Official AWS SDK for Python; enables programmatic AWS interactions.  |
@@ -116,7 +116,6 @@ The main goals of this project are:
 
 
 ---
-
 
 ## Main Challenges Faced
 
