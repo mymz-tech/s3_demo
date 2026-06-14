@@ -120,7 +120,7 @@ The main goals of this project are:
 
 ## Main Challenges Faced
 
-### Challenge 1: 
+### Challenge 1: Connecting Python to AWS
 
 | Section       | Details |
 |---------------|---------|
