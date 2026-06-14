@@ -57,7 +57,7 @@ The main goals of this project are:
 | **Process**   | Create Bucket → Upload File → Delete File |
 
 
-### create_bucket()
+### 🪣 create_bucket()
 
 | Section       | Details |
 |---------------|---------|
@@ -67,13 +67,13 @@ The main goals of this project are:
 | **Process**   | Bucket Name → AWS S3 → New Bucket Created |
 
 
- **Screenshot**
+ ### Screenshot
  
 <img width="1867" height="446" alt="image" src="https://github.com/user-attachments/assets/a36dfd7e-10ba-4398-88db-0542d42d107f" />
 
 ---
 
-### upload_file()
+### 📤 upload_file()
 
 | Section       | Details |
 |---------------|---------|
@@ -83,12 +83,12 @@ The main goals of this project are:
 | **Process**   | Local File → Python Script → Amazon S3 Bucket |
 
 
-**Screenshots (Before)**
+### Screenshots (Before)
 
 <img width="1720" height="472" alt="image" src="https://github.com/user-attachments/assets/f2d14a39-e31f-40f7-9b80-b83002d38412" />
 
 
-**Screenshots (After)**
+### Screenshots (After)
 
 <img width="533" height="66" alt="image" src="https://github.com/user-attachments/assets/5adff9f7-a894-408b-ac98-8a853a317b4a" />
 
@@ -96,7 +96,7 @@ The main goals of this project are:
 
 ---
 
-### delete_file()
+### 🗑 delete_file()
 
 | Section       | Details |
 |---------------|---------|
@@ -106,7 +106,7 @@ The main goals of this project are:
 | **Process**   | S3 Object → Delete Request → Object Removed |
 
 
-**After**
+### After
 
 
 <img width="571" height="122" alt="image" src="https://github.com/user-attachments/assets/14537eab-40e7-4419-8c0f-0dcca21a8c8a" />
