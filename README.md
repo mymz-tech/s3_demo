@@ -85,14 +85,15 @@ The main goals of this project are:
 
 ### Screenshots (Before)
 
-<img width="1720" height="472" alt="image" src="https://github.com/user-attachments/assets/f2d14a39-e31f-40f7-9b80-b83002d38412" />
+<img width="1113" height="362" alt="image" src="https://github.com/user-attachments/assets/9155cc60-98cb-47f3-adbf-1de57d5e77ba" />
 
 
-### Screenshots (After)
+### Screenshots (After Transformation Upload)
 
 <img width="533" height="66" alt="image" src="https://github.com/user-attachments/assets/5adff9f7-a894-408b-ac98-8a853a317b4a" />
 
-<img width="1617" height="493" alt="image" src="https://github.com/user-attachments/assets/c676a964-a82c-4348-b21f-9b22c3c9a338" />
+<img width="1126" height="278" alt="image" src="https://github.com/user-attachments/assets/d4171959-f73b-4167-a8a6-cd9f0987f6eb" />
+
 
 ---
 
