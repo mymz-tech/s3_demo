@@ -15,6 +15,8 @@ The main goals of this project are:
 
 * Create an S3 bucket using Python
 * Upload files from a local machine to S3
+* Transform the raw data into clean valid data
+* Upload transfromed data back to S3
 * Delete files from S3
 * Implement error handling using try/except blocks
 * Organise the code using reusable functions
