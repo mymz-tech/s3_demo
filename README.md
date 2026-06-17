@@ -174,6 +174,11 @@ The main goals of this project are:
 | Code Organisation | Split functionality into separate Python modules |
 
 ---
+## Error Handling Output
+
+<img width="962" height="291" alt="image" src="https://github.com/user-attachments/assets/545c3ef2-80c7-45ff-98f6-dbbf4f6ad661" />
+
+---
 
 ## Finished Product
 
